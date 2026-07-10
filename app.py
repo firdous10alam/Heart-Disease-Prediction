@@ -9,6 +9,7 @@ expected_columns = joblib.load("columns.pkl")
 st.title("Heart Stroke Prediction by Firdous")
 st.markdown("Provide the following Details")
 
+
 age = st.slider("Age", 18, 100, 40)
 sex = st.selectbox("Sex",['M','F'])
 chest_pain = st.selectbox("Chest Pain Type",['ATA','NAP','TA','ASY',])
@@ -61,3 +62,6 @@ if st.button("Predict"):
         st.error("⚠️ High Risk of Heart Disease")
     else:
         st.success("✅ Low Risk of Heart Disease")
+
+# print("Streamlit app is running...")p
+print("Stream lit is here how are you")
